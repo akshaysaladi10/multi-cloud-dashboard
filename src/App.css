@@ -1,0 +1,57 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(to right, #e3f2fd, #ffffff);
+  text-align: center;
+}
+
+h1 {
+  color: #222;
+}
+
+button {
+  margin: 8px;
+  padding: 10px 20px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.card {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.card {
+  width: 300px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.alert {
+  color: red;
+  font-weight: bold;
+}
+
+.good {
+  color: green;
+  font-weight: bold;
+}
+
+.table {
+  margin: auto;
+  border-collapse: collapse;
+}
+
+.table td, .table th {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
